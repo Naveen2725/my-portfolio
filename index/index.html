@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Naveen Kumar | Portfolio</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/todo.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <a href="#home" class="logo">NAVEEN<span>.</span></a>
+
+        <nav id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#todo">To-Do</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="menu-btn" id="menuBtn" type="button">
+            ☰
+        </button>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+
+            <p class="welcome">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+            <h1>I'm <span>Naveen Kumar</span></h1>
+
+            <h2>Engineering Student & Web Developer</h2>
+
+            <p>
+                I am passionate about technology,
+                programming and creating creative websites.
+                I enjoy learning new things and improving
+                my development skills.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+
+        </div>
+
+        <div class="profile-card">
+            <div class="profile-circle">NK</div>
+
+            <h2>Naveen Kumar</h2>
+
+            <p>Beginner Web Developer</p>
+
+            <div class="profile-line"></div>
+
+            <p class="profile-bottom">
+                Learn • Create • Grow
+            </p>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+
+        <p class="small-heading">INTRODUCTION</p>
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-box">
+
+            <p>
+                Hello! I am Naveen Kumar, an engineering student
+                interested in web development and technology.
+
+                I am currently learning HTML, CSS and JavaScript.
+                My goal is to become a skilled developer by
+                building real-world projects and practising regularly.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+
+        <p class="small-heading">MY KNOWLEDGE</p>
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Website Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Website Styling</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Website Functionality</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>C</h3>
+                <p>Programming Basics</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Basic Programming</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <p class="small-heading">MY WORK</p>
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+
+                <span class="project-number">01</span>
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    A personal website created using
+                    HTML, CSS and JavaScript to showcase
+                    my skills and projects.
+                </p>
+
+                <span class="project-tech">
+                    HTML • CSS • JS
+                </span>
+
+            </div>
+
+            <div class="project-card">
+
+                <span class="project-number">02</span>
+
+                <h3>To-Do List Application</h3>
+
+                <p>
+                    A simple task management application
+                    to add, complete and delete daily tasks.
+                </p>
+
+                <span class="project-tech">
+                    HTML • CSS • JS
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- To-Do List Section -->
+    <section id="todo" class="section todo-section">
+
+        <p class="small-heading">STAY PRODUCTIVE</p>
+
+        <h2 class="section-title">My To-Do List</h2>
+
+        <p class="todo-description">
+            Organize your day and complete your tasks!
+        </p>
+
+        <div class="todo-container">
+
+            <form id="todoForm">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task..."
+                    maxlength="100"
+                    autocomplete="off"
+                >
+
+                <button type="submit" class="add-btn">
+                    + Add Task
+                </button>
+
+            </form>
+
+            <div class="todo-info">
+
+                <h3>My Tasks</h3>
+
+                <span id="taskCount">0 tasks left</span>
+
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage">
+                No tasks yet. Add your first task!
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+
+        <p class="small-heading">GET IN TOUCH</p>
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-box">
+
+            <p>
+                Have a project idea or want to connect?
+                Feel free to contact me.
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:yourmail@gmail.com">
+                    yourmail@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>GitHub:</strong>
+                <a href="https://github.com/" target="_blank"
+                   rel="noopener noreferrer">
+                    My GitHub
+                </a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © <span id="year"></span> Naveen Kumar.
+            All Rights Reserved.
+        </p>
+
+        <p>Made with HTML, CSS & JavaScript 💜</p>
+
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="../js/script.js"></script>
+    <script src="../js/todo.js"></script>
+</body>
+</html>
